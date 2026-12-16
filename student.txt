@@ -2,3 +2,4 @@ Student name :Arun
 Department : CSE
 Year : Second year
 Subject : Git
+Purpose : track and audit repository changes
